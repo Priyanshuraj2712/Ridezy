@@ -1,0 +1,3 @@
+import React from 'react'
+import Card from '../../components/Card'
+export default function PaymentOptions(){ return (<div><h3 className="text-lg font-semibold mb-3">Payment Options</h3><div className="grid md:grid-cols-3 gap-3"><Card><div className="font-medium">UPI</div><div className="text-sm text-gray-600 mt-2">Pay with UPI (demo)</div></Card><Card><div className="font-medium">Card</div><div className="text-sm text-gray-600 mt-2">Card payment (demo)</div></Card><Card><div className="font-medium">Wallet</div><div className="text-sm text-gray-600 mt-2">In-app wallet (demo)</div></Card></div></div>) }
